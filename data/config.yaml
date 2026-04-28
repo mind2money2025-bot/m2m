@@ -1,0 +1,72 @@
+###############################################
+# M2M Trading Platform Configuration
+# Version: v0.0.1
+###############################################
+
+app:
+  name: "M2M Trading Platform"
+  version: "v0.0.1"
+  host: "0.0.0.0"
+  port: 9901
+  debug: false
+  secret_key: "CHANGE-THIS-TO-A-RANDOM-SECRET-KEY"
+  jwt_expiry_minutes: 60
+  otp_expiry_minutes: 5
+
+database:
+  url: "sqlite:///./data/m2m.db"
+
+email:
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  smtp_user: ""
+  smtp_password: ""
+  from_email: ""
+  use_tls: true
+
+brokers:
+  shoonya:
+    enabled: false
+    api_key: ""
+    api_secret: ""
+    user_id: ""
+    password: ""
+    totp_secret: ""
+    vendor_code: ""
+    imei: ""
+    base_url: "https://api.shoonya.com"
+
+  upstox:
+    enabled: false
+    api_key: ""
+    api_secret: ""
+    redirect_uri: "http://localhost:9901/api/v1/brokers/upstox/callback"
+    base_url: "https://api.upstox.com/v2"
+
+  trademartonline:
+    enabled: false
+    api_key: ""
+    api_secret: ""
+    user_id: ""
+    password: ""
+    base_url: "https://api.trademartonline.com"
+
+trading:
+  default_exchange: "NSE"
+  supported_exchanges:
+    - "NSE"
+    - "NFO"
+    - "BSE"
+  demo_initial_balance: 1000000
+  max_positions: 20
+  risk_per_trade_percent: 2.0
+
+tradingview:
+  webhook_secret: "CHANGE-THIS-WEBHOOK-SECRET"
+  allowed_ips: []
+
+logging:
+  level: "INFO"
+  file: "logs/m2m.log"
+  max_size_mb: 10
+  backup_count: 5
