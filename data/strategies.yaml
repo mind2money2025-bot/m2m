@@ -1,0 +1,42 @@
+###############################################
+# Trading Strategies Configuration
+###############################################
+
+strategies:
+  - name: "SMA Crossover"
+    id: "sma_crossover"
+    enabled: true
+    params:
+      fast_period: 9
+      slow_period: 21
+      exchange: "NSE"
+      timeframe: "15m"
+
+  - name: "RSI Reversal"
+    id: "rsi_reversal"
+    enabled: true
+    params:
+      period: 14
+      overbought: 70
+      oversold: 30
+      exchange: "NSE"
+      timeframe: "5m"
+
+  - name: "MACD Strategy"
+    id: "macd_strategy"
+    enabled: false
+    params:
+      fast_period: 12
+      slow_period: 26
+      signal_period: 9
+      exchange: "NSE"
+      timeframe: "15m"
+
+  - name: "Bollinger Band Breakout"
+    id: "bb_breakout"
+    enabled: false
+    params:
+      period: 20
+      std_dev: 2
+      exchange: "NSE"
+      timeframe: "15m"

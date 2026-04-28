@@ -1,0 +1,41 @@
+###############################################
+# Default Watchlist
+###############################################
+
+watchlists:
+  - name: "Nifty 50 Large Caps"
+    symbols:
+      - "RELIANCE"
+      - "TCS"
+      - "HDFCBANK"
+      - "INFY"
+      - "ICICIBANK"
+      - "HINDUNILVR"
+      - "SBIN"
+      - "BHARTIARTL"
+      - "KOTAKBANK"
+      - "ITC"
+
+  - name: "Bank Nifty"
+    symbols:
+      - "HDFCBANK"
+      - "ICICIBANK"
+      - "SBIN"
+      - "KOTAKBANK"
+      - "AXISBANK"
+      - "INDUSINDBK"
+      - "BANDHANBNK"
+      - "AUBANK"
+      - "FEDERALBNK"
+      - "IDFCFIRSTB"
+
+  - name: "IT Stocks"
+    symbols:
+      - "TCS"
+      - "INFY"
+      - "WIPRO"
+      - "HCLTECH"
+      - "TECHM"
+      - "LTIM"
+      - "MPHASIS"
+      - "COFORGE"

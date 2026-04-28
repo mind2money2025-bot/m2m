@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  m2m:
+    build: .
+    container_name: m2m-trading
+    ports:
+      - "9901:9901"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
